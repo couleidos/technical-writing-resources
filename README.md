@@ -53,6 +53,7 @@ Technical writing is a form of communication that helps users solve problems wit
 - [Writing Tips for Software Developers – How to Become a Better Tech Writer](https://www.freecodecamp.org/news/writing-tips-software-developers/)
 - [11 Best Practices for Writing API Documentation](https://treblle.com/blog/11-best-practices-for-writing-api-documentation)
 - [Technical Writing vs Technical Blogging](https://lo-victoria.com/what-you-need-to-know-about-technical-writing-vs-technical-blogging#cknj3ppa30d7m2ks14c8o0vnf)
+- [AI in Technical Writing: What Does the Future Hold?](https://www.writeinteractive.com/ai-in-technical-writing/)
 
 ## Books
 
@@ -221,3 +222,4 @@ Here are some resources to technical writing interview questions to help you pre
 ##
 
 <p align="center">Made with ❤️ by <a href="https://twitter.com/that_yhemmygirl">Damilola Ezekiel</a> </p>
+
